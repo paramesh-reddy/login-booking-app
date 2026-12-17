@@ -1,0 +1,6 @@
+{
+  "name": "Forma — Creator Login & Booking Studio",
+  "description": "Creator onboarding, authentication, website customizer, availability scheduling, and 1:1 session booking workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
